@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Community & Events | Dominova</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/lucide/dist/umd/lucide.min.js"></script>
+    <style>
+        .community-card {
+            padding: 35px;
+            text-align: left;
+            height: 100%;
+        }
+        .community-card h3 {
+            margin: 15px 0;
+            font-size: 1.4rem;
+        }
+        .community-card p {
+            font-size: 0.95rem;
+            color: var(--text-secondary);
+            line-height: 1.6;
+        }
+        .stat-item {
+            text-align: center;
+        }
+        .stat-number {
+            font-size: 3rem;
+            font-weight: 800;
+            color: var(--primary-color);
+            display: block;
+            margin-bottom: 5px;
+        }
+        .stat-label {
+            font-size: 0.9rem;
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+    </style>
+</head>
+<body>
+    <div class="stars-container" id="stars"></div>
+    <div class="glow-bg"></div>
+
+    <nav id="navbar" class="scrolled">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Dominova</a>
+            <ul class="nav-links">
+                <li><a href="index.html#home">Home</a></li>
+                <li><a href="ambassador.html">Ambassador</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="community.html" class="active">Community & Events</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="theme-toggle" title="Toggle Theme">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="theme-icon"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path></svg>
+                </button>
+                <a href="https://docs.google.com/forms/d/e/1FAIpQLSfUViucS4dHVeclfPZkE-yeV3QrBg2LQJU3gWmg-2Rkr2pnAg/viewform" class="btn btn-primary btn-sm">Apply Now</a>
+            </div>
+            <button class="mobile-menu-btn" id="mobile-menu-btn">
+                <i data-lucide="menu"></i>
+            </button>
+        </div>
+    </nav>
+
+    <main>
+        <section class="section">
+            <div class="container">
+                <div class="section-header" style="margin-top: 40px; margin-bottom: 60px;">
+                    <h1 class="section-title" style="font-size: 3.5rem;">Community & <span class="gradient-text">Events</span></h1>
+                    <p class="section-subtitle">Be part of a vibrant community that learns, builds, and grows together.</p>
+                </div>
+
+                <div class="grid grid-2">
+                    <!-- Community Programs -->
+                    <div class="glass-card community-card">
+                        <div class="task-icon-bg" style="width: 45px; height: 45px; border-radius: 12px; background: rgba(59, 130, 246, 0.1);">
+                            <i data-lucide="users" style="color: #3b82f6;"></i>
+                        </div>
+                        <h3>Community Programs</h3>
+                        <p>Join our growing tech community of students, developers, and entrepreneurs. Collaborate, learn, and grow together through peer-driven programs and open-source contributions.</p>
+                    </div>
+                    <!-- Workshops & Bootcamps -->
+                    <div class="glass-card community-card">
+                        <div class="task-icon-bg" style="width: 45px; height: 45px; border-radius: 12px; background: rgba(59, 130, 246, 0.1);">
+                            <i data-lucide="calendar" style="color: #3b82f6;"></i>
+                        </div>
+                        <h3>Workshops & Bootcamps</h3>
+                        <p>Attend hands-on workshops on web development, mobile apps, digital marketing, and career skills. Led by industry mentors with real-world projects.</p>
+                    </div>
+                    <!-- Events & Meetups -->
+                    <div class="glass-card community-card">
+                        <div class="task-icon-bg" style="width: 45px; height: 45px; border-radius: 12px; background: rgba(59, 130, 246, 0.1);">
+                            <i data-lucide="star" style="color: #3b82f6;"></i>
+                        </div>
+                        <h3>Events & Meetups</h3>
+                        <p>Participate in hackathons, tech talks, networking events, and campus drives. Connect with like-minded peers and industry professionals.</p>
+                    </div>
+                    <!-- Ambassador Events -->
+                    <div class="glass-card community-card">
+                        <div class="task-icon-bg" style="width: 45px; height: 45px; border-radius: 12px; background: rgba(59, 130, 246, 0.1);">
+                            <i data-lucide="zap" style="color: #3b82f6;"></i>
+                        </div>
+                        <h3>Ambassador Events</h3>
+                        <p>Campus ambassadors get priority access to all Dominova events, exclusive workshops, leadership summits, and community meetups. Represent Dominova and stand out.</p>
+                    </div>
+                </div>
+
+                <!-- Stats Section -->
+                <div class="grid grid-3" style="margin-top: 100px; margin-bottom: 80px;">
+                    <div class="stat-item">
+                        <span class="stat-number">1200+</span>
+                        <span class="stat-label">Community Members</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">35+</span>
+                        <span class="stat-label">Events Hosted</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">50+</span>
+                        <span class="stat-label">Workshops Done</span>
+                    </div>
+                </div>
+
+                <!-- Portfolio Button -->
+                <div style="display: flex; justify-content: center; margin-bottom: 60px;">
+                    <a href="https://dominova-portfolio-showcase.vercel.app/" class="btn btn-primary" style="padding: 15px 40px; font-size: 1.1rem; border-radius: 12px;">
+                        View Portfolio
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contact">
+        <div class="container footer-content">
+            <div class="footer-info">
+                <a href="#" class="logo">Dominova</a>
+                <p>IT Services & EdTech company empowering students across India with real-world skills and career opportunities.</p>
+            </div>
+            <div class="footer-contact">
+                <h4>Contact</h4>
+                <ul>
+                    <li><i data-lucide="phone"></i> +91 8754325192</li>
+                    <li><i data-lucide="mail"></i> dominova.office@gmail.com</li>
+                    <li><i data-lucide="map-pin"></i> Chennai, Tamil Nadu</li>
+                    <li><i data-lucide="globe"></i> dominova.tech</li>
+                </ul>
+            </div>
+            <div class="footer-follow">
+                <h4>Follow Us</h4>
+                <div class="social-box-row">
+                    <a href="https://www.instagram.com/dominova_chennai_" class="social-box" target="_blank" rel="noopener noreferrer">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="social-icon"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line></svg>
+                    </a>
+                    <a href="https://www.linkedin.com/checkpoint/lg/login-challenge-submit?lastCv=AgHIsHodP0FnTQAAAZ27O95_7TT-6vbqxhikryOzzd28LcUoU--3WyZRtEo&_d=d&session_redirect=%2Fauthwall&vcd=AgEdydx-GfunKAAAAZ27RRyPC4We1YGYjL_N4NFXBhXeRyR4nj1aV5W56YrZQpGCbYybVJN-vw-luzm13yqn4HL_FVuktw&pageInstance=urn%3Ali%3Apage%3Ad_checkpoint_ch_captchaV2Challenge%3BoDwJVRueS2u%2BOsjjLBs0Wg%3D%3D&controlId=d_checkpoint_ch_captchaV2Challenge-Submit&ut=1pEqN-rHuUVYc1" class="social-box" target="_blank" rel="noopener noreferrer">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="social-icon"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect width="4" height="12" x="2" y="9"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                    </a>
+                    <a href="https://dominova-portfolio-showcase.vercel.app/" class="social-box" target="_blank" rel="noopener noreferrer">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="social-icon"><rect width="20" height="14" x="2" y="7" rx="2" ry="2"></rect><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Dominova. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            lucide.createIcons();
+        });
+    </script>
+</body>
+</html>

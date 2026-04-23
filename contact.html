@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Dominova</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/lucide/dist/umd/lucide.min.js"></script>
+    <style>
+        .contact-list-container {
+            max-width: 800px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            padding: 20px;
+        }
+        .contact-row {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            padding: 25px 30px;
+            text-align: left;
+        }
+        .contact-icon-box {
+            width: 54px;
+            height: 54px;
+            background: rgba(59, 130, 246, 0.1);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+        .contact-icon-box i {
+            color: #3b82f6;
+            width: 24px;
+            height: 24px;
+        }
+        .contact-details span {
+            display: block;
+            font-size: 0.85rem;
+            color: var(--text-secondary);
+            margin-bottom: 4px;
+        }
+        .contact-details h3 {
+            font-size: 1.2rem;
+            font-weight: 600;
+            margin: 0;
+            color: var(--text-primary);
+        }
+    </style>
+</head>
+<body>
+    <div class="stars-container" id="stars"></div>
+    <div class="glow-bg"></div>
+
+    <nav id="navbar" class="scrolled">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Dominova</a>
+            <ul class="nav-links">
+                <li><a href="index.html#home">Home</a></li>
+                <li><a href="ambassador.html">Ambassador</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="community.html">Community & Events</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="theme-toggle" title="Toggle Theme">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="theme-icon"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path></svg>
+                </button>
+                <a href="https://docs.google.com/forms/d/e/1FAIpQLSfUViucS4dHVeclfPZkE-yeV3QrBg2LQJU3gWmg-2Rkr2pnAg/viewform" class="btn btn-primary btn-sm">Apply Now</a>
+            </div>
+            <button class="mobile-menu-btn" id="mobile-menu-btn">
+                <i data-lucide="menu"></i>
+            </button>
+        </div>
+    </nav>
+
+    <main>
+        <section class="section">
+            <div class="container">
+                <div class="section-header" style="margin-top: 40px; margin-bottom: 50px;">
+                    <h1 class="section-title" style="font-size: 3.5rem;">Contact <span class="gradient-text">Us</span></h1>
+                    <p class="section-subtitle">Get in touch with the Dominova team</p>
+                </div>
+
+                <div class="contact-list-container">
+                    <!-- Phone -->
+                    <div class="glass-card contact-row">
+                        <div class="contact-icon-box">
+                            <i data-lucide="phone"></i>
+                        </div>
+                        <div class="contact-details">
+                            <span>Phone</span>
+                            <h3>+91 8754325192</h3>
+                        </div>
+                    </div>
+                    <!-- Email -->
+                    <div class="glass-card contact-row">
+                        <div class="contact-icon-box">
+                            <i data-lucide="mail"></i>
+                        </div>
+                        <div class="contact-details">
+                            <span>Email</span>
+                            <h3>dominova.office@gmail.com</h3>
+                        </div>
+                    </div>
+                    <!-- Location -->
+                    <div class="glass-card contact-row">
+                        <div class="contact-icon-box">
+                            <i data-lucide="map-pin"></i>
+                        </div>
+                        <div class="contact-details">
+                            <span>Location</span>
+                            <h3>Chennai, Tamil Nadu</h3>
+                        </div>
+                    </div>
+                    <!-- Website -->
+                    <div class="glass-card contact-row">
+                        <div class="contact-icon-box">
+                            <i data-lucide="globe"></i>
+                        </div>
+                        <div class="contact-details">
+                            <span>Website</span>
+                            <h3>dominova.tech</h3>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Centered Social Icons -->
+                <div style="display: flex; justify-content: center; gap: 20px; margin-top: 40px; margin-bottom: 40px;">
+                    <a href="https://www.instagram.com/dominova_chennai_" class="social-box" target="_blank" rel="noopener noreferrer">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="social-icon"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line></svg>
+                    </a>
+                    <a href="https://www.linkedin.com/checkpoint/lg/login-challenge-submit?lastCv=AgHIsHodP0FnTQAAAZ27O95_7TT-6vbqxhikryOzzd28LcUoU--3WyZRtEo&_d=d&session_redirect=%2Fauthwall&vcd=AgEdydx-GfunKAAAAZ27RRyPC4We1YGYjL_N4NFXBhXeRyR4nj1aV5W56YrZQpGCbYybVJN-vw-luzm13yqn4HL_FVuktw&pageInstance=urn%3Ali%3Apage%3Ad_checkpoint_ch_captchaV2Challenge%3BoDwJVRueS2u%2BOsjjLBs0Wg%3D%3D&controlId=d_checkpoint_ch_captchaV2Challenge-Submit&ut=1pEqN-rHuUVYc1" class="social-box" target="_blank" rel="noopener noreferrer">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="social-icon"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect width="4" height="12" x="2" y="9"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contact">
+        <div class="container footer-content">
+            <div class="footer-info">
+                <a href="#" class="logo">Dominova</a>
+                <p>IT Services & EdTech company empowering students across India with real-world skills and career opportunities.</p>
+            </div>
+            <div class="footer-contact">
+                <h4>Contact</h4>
+                <ul>
+                    <li><i data-lucide="phone"></i> +91 8754325192</li>
+                    <li><i data-lucide="mail"></i> dominova.office@gmail.com</li>
+                    <li><i data-lucide="map-pin"></i> Chennai, Tamil Nadu</li>
+                    <li><i data-lucide="globe"></i> dominova.tech</li>
+                </ul>
+            </div>
+            <div class="footer-follow">
+                <h4>Follow Us</h4>
+                <div class="social-box-row">
+                    <a href="https://www.instagram.com/dominova_chennai_" class="social-box" target="_blank" rel="noopener noreferrer">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="social-icon"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line></svg>
+                    </a>
+                    <a href="https://www.linkedin.com/checkpoint/lg/login-challenge-submit?lastCv=AgHIsHodP0FnTQAAAZ27O95_7TT-6vbqxhikryOzzd28LcUoU--3WyZRtEo&_d=d&session_redirect=%2Fauthwall&vcd=AgEdydx-GfunKAAAAZ27RRyPC4We1YGYjL_N4NFXBhXeRyR4nj1aV5W56YrZQpGCbYybVJN-vw-luzm13yqn4HL_FVuktw&pageInstance=urn%3Ali%3Apage%3Ad_checkpoint_ch_captchaV2Challenge%3BoDwJVRueS2u%2BOsjjLBs0Wg%3D%3D&controlId=d_checkpoint_ch_captchaV2Challenge-Submit&ut=1pEqN-rHuUVYc1" class="social-box" target="_blank" rel="noopener noreferrer">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="social-icon"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect width="4" height="12" x="2" y="9"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                    </a>
+                    <a href="https://dominova-portfolio-showcase.vercel.app/" class="social-box" target="_blank" rel="noopener noreferrer">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="social-icon"><rect width="20" height="14" x="2" y="7" rx="2" ry="2"></rect><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Dominova. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            lucide.createIcons();
+        });
+    </script>
+</body>
+</html>

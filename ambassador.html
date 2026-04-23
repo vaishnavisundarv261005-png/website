@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Ambassadors | Dominova</title>
+    <meta name="description" content="Meet the faces driving Dominova's mission forward in colleges across India.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/lucide/dist/umd/lucide.min.js"></script>
+    <style>
+        .ambassador-hero {
+            padding-top: 150px;
+            padding-bottom: 60px;
+            text-align: center;
+        }
+        
+        .ambassador-title {
+            font-size: clamp(2.5rem, 8vw, 4.5rem);
+            color: var(--primary-color);
+            margin: 10px 0;
+            font-weight: 800;
+        }
+        
+        .ambassador-subtitle {
+            font-size: 1.25rem;
+            color: var(--text-secondary);
+            margin-bottom: 10px;
+        }
+        
+        .ambassador-note {
+            font-size: 0.9rem;
+            color: var(--text-secondary);
+            font-style: italic;
+            opacity: 0.8;
+        }
+        
+        .ambassador-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+            gap: 25px;
+            margin-top: 50px;
+            padding-bottom: 100px;
+        }
+        
+        .ambassador-card {
+            background: var(--glass-bg);
+            border: 1px solid var(--glass-border);
+            border-radius: 20px;
+            overflow: hidden;
+            transition: var(--transition-normal);
+            position: relative;
+        }
+        
+        .ambassador-card:hover {
+            transform: translateY(-10px);
+            border-color: var(--primary-color);
+            box-shadow: 0 10px 30px rgba(14, 165, 233, 0.2);
+        }
+        
+        .ambassador-img-container {
+            width: 100%;
+            aspect-ratio: 1/1.2;
+            overflow: hidden;
+            background: #1e293b;
+        }
+        
+        .ambassador-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition-normal);
+        }
+        
+        .ambassador-card:hover .ambassador-img {
+            transform: scale(1.05);
+        }
+        
+        .floating-insta {
+            position: fixed;
+            bottom: 30px;
+            left: 30px;
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+            z-index: 1000;
+            transition: var(--transition-fast);
+        }
+        
+        .floating-insta:hover {
+            transform: scale(1.1) rotate(5deg);
+        }
+
+        @media (max-width: 768px) {
+            .ambassador-hero {
+                padding-top: 120px;
+            }
+            .ambassador-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 15px;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .ambassador-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="stars-container" id="stars"></div>
+    <div class="glow-bg"></div>
+
+    <nav id="navbar" class="scrolled">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Dominova</a>
+            <ul class="nav-links">
+                <li><a href="index.html#home">Home</a></li>
+                <li><a href="ambassador.html" class="active">Ambassador</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="community.html">Community & Events</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="theme-toggle" title="Toggle Theme">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="theme-icon"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path></svg>
+                </button>
+                <a href="https://docs.google.com/forms/d/e/1FAIpQLSfUViucS4dHVeclfPZkE-yeV3QrBg2LQJU3gWmg-2Rkr2pnAg/viewform" class="btn btn-primary btn-sm">Apply Now</a>
+            </div>
+            <button class="mobile-menu-btn" id="mobile-menu-btn">
+                <i data-lucide="menu"></i>
+            </button>
+        </div>
+        <!-- Mobile Menu Overlay -->
+        <div class="mobile-menu" id="mobile-menu">
+            <button class="close-menu" id="close-menu">
+                <i data-lucide="x"></i>
+            </button>
+            <ul class="mobile-nav-links">
+                <li><a href="index.html#home">Home</a></li>
+                <li><a href="ambassador.html" class="active">Ambassador</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="community.html">Community & Events</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+        <header class="ambassador-hero" data-reveal>
+            <div class="badge">★ OUR CHAMPIONS ★</div>
+            <h1 class="ambassador-title">Campus Ambassadors</h1>
+            <p class="ambassador-subtitle">The faces driving our mission forward</p>
+            <p class="ambassador-note">New ambassadors added regularly</p>
+        </header>
+
+        <div class="ambassador-grid">
+            <!-- Ambassador Card 1 -->
+            <div class="ambassador-card" data-reveal>
+                <div class="ambassador-img-container">
+                    <img src="ambassador1.png" alt="Campus Ambassador" class="ambassador-img">
+                </div>
+            </div>
+            <!-- Ambassador Card 2 -->
+            <div class="ambassador-card" data-reveal>
+                <div class="ambassador-img-container">
+                    <img src="ambassador2.png" alt="Campus Ambassador" class="ambassador-img">
+                </div>
+            </div>
+            <!-- Ambassador Card 3 -->
+            <div class="ambassador-card" data-reveal>
+                <div class="ambassador-img-container">
+                    <img src="ambassador1.png" alt="Campus Ambassador" class="ambassador-img">
+                </div>
+            </div>
+            <!-- Ambassador Card 4 -->
+            <div class="ambassador-card" data-reveal>
+                <div class="ambassador-img-container">
+                    <img src="ambassador2.png" alt="Campus Ambassador" class="ambassador-img">
+                </div>
+            </div>
+            <!-- Ambassador Card 5 -->
+            <div class="ambassador-card" data-reveal>
+                <div class="ambassador-img-container">
+                    <img src="ambassador1.png" alt="Campus Ambassador" class="ambassador-img">
+                </div>
+            </div>
+            <!-- Ambassador Card 6 -->
+            <div class="ambassador-card" data-reveal>
+                <div class="ambassador-img-container">
+                    <img src="ambassador2.png" alt="Campus Ambassador" class="ambassador-img">
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <a href="https://www.instagram.com/dominova_chennai_" class="floating-insta" target="_blank" rel="noopener noreferrer">
+        <i data-lucide="instagram"></i>
+    </a>
+
+    <footer id="contact">
+        <div class="container footer-content">
+            <div class="footer-info">
+                <a href="#" class="logo">Dominova</a>
+                <p>IT Services & EdTech company empowering students across India with real-world skills and career opportunities.</p>
+            </div>
+            <div class="footer-contact">
+                <h4>Contact</h4>
+                <ul>
+                    <li><i data-lucide="phone"></i> +91 8754325192</li>
+                    <li><i data-lucide="mail"></i> dominova.office@gmail.com</li>
+                    <li><i data-lucide="map-pin"></i> Chennai, Tamil Nadu</li>
+                    <li><i data-lucide="globe"></i> dominova.tech</li>
+                </ul>
+            </div>
+            <div class="footer-follow">
+                <h4>Follow Us</h4>
+                <div class="social-box-row">
+                    <a href="https://www.instagram.com/dominova_chennai_" class="social-box" target="_blank" rel="noopener noreferrer">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="social-icon"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line></svg>
+                    </a>
+                    <a href="https://www.linkedin.com/checkpoint/lg/login-challenge-submit?lastCv=AgHIsHodP0FnTQAAAZ27O95_7TT-6vbqxhikryOzzd28LcUoU--3WyZRtEo&_d=d&session_redirect=%2Fauthwall&vcd=AgEdydx-GfunKAAAAZ27RRyPC4We1YGYjL_N4NFXBhXeRyR4nj1aV5W56YrZQpGCbYybVJN-vw-luzm13yqn4HL_FVuktw&pageInstance=urn%3Ali%3Apage%3Ad_checkpoint_ch_captchaV2Challenge%3BoDwJVRueS2u%2BOsjjLBs0Wg%3D%3D&controlId=d_checkpoint_ch_captchaV2Challenge-Submit&ut=1pEqN-rHuUVYc1" class="social-box" target="_blank" rel="noopener noreferrer">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="social-icon"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect width="4" height="12" x="2" y="9"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                    </a>
+                    <a href="https://dominova-portfolio-showcase.vercel.app/" class="social-box" target="_blank" rel="noopener noreferrer">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="social-icon"><rect width="20" height="14" x="2" y="7" rx="2" ry="2"></rect><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Dominova. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <button id="back-to-top" class="back-to-top">
+        <i data-lucide="arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            lucide.createIcons();
+            
+            // Animation for reveals
+            const observerOptions = {
+                threshold: 0.1
+            };
+            
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('active');
+                    }
+                });
+            }, observerOptions);
+            
+            document.querySelectorAll('[data-reveal]').forEach(el => observer.observe(el));
+        });
+    </script>
+</body>
+</html>

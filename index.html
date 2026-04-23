@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dominova | Campus Ambassador Program</title>
+    <meta name="description" content="Join the Dominova Campus Ambassador Program and kickstart your professional journey with IT Services and EdTech leader.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://cdn.jsdelivr.net/npm/lucide/dist/umd/lucide.min.js"></script>
+</head>
+<body>
+    <div class="stars-container" id="stars"></div>
+    <div class="glow-bg"></div>
+
+    <nav id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">Dominova</a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="ambassador.html">Ambassador</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="community.html">Community & Events</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="theme-toggle" title="Toggle Theme">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="theme-icon"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path></svg>
+                </button>
+                <a href="https://docs.google.com/forms/d/e/1FAIpQLSfUViucS4dHVeclfPZkE-yeV3QrBg2LQJU3gWmg-2Rkr2pnAg/viewform" class="btn btn-primary btn-sm">Apply Now</a>
+            </div>
+            <button class="mobile-menu-btn" id="mobile-menu-btn">
+                <i data-lucide="menu"></i>
+            </button>
+        </div>
+        <!-- Mobile Menu Overlay -->
+        <div class="mobile-menu" id="mobile-menu">
+            <button class="close-menu" id="close-menu">
+                <i data-lucide="x"></i>
+            </button>
+            <ul class="mobile-nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="ambassador.html">Ambassador</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="community.html">Community & Events</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="container hero-content">
+                <div class="badge">Grow Your Career</div>
+                <h1><span class="gradient-text">Dominova</span><br>Campus Ambassador Program</h1>
+                <p class="subtitle">Build your career while representing Dominova in your college</p>
+                <div class="hero-btns">
+                    <a href="https://docs.google.com/forms/d/e/1FAIpQLSfUViucS4dHVeclfPZkE-yeV3QrBg2LQJU3gWmg-2Rkr2pnAg/viewform" class="btn btn-primary btn-glow">
+                        <i data-lucide="users"></i> Apply for Ambassador <i data-lucide="arrow-right"></i>
+                    </a>
+                    <a href="https://docs.google.com/forms/d/e/1FAIpQLSfUViucS4dHVeclfPZkE-yeV3QrBg2LQJU3gWmg-2Rkr2pnAg/viewform" class="btn btn-outline btn-glow">
+                        Apply for Internship
+                    </a>
+                    <a href="https://chat.whatsapp.com/KR2smflkWytDxVsbcOEDbB" class="btn btn-outline btn-glow">
+                        Join Community
+                    </a>
+                </div>
+                <div class="scroll-indicator">
+                    <div class="mouse">
+                        <div class="wheel"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">About <span class="gradient-text">Dominova</span></h2>
+                    <p class="section-subtitle">Dominova is an IT Services and EdTech company based in Chennai, empowering students with real-world skills and career opportunities.</p>
+                </div>
+                <div class="grid grid-4 about-grid">
+                    <div class="glass-card about-card" data-reveal>
+                        <i data-lucide="graduation-cap" class="card-icon"></i>
+                        <h3>Internships</h3>
+                    </div>
+                    <div class="glass-card about-card" data-reveal>
+                        <i data-lucide="book-open" class="card-icon"></i>
+                        <h3>Courses</h3>
+                    </div>
+                    <div class="glass-card about-card" data-reveal>
+                        <i data-lucide="users-2" class="card-icon"></i>
+                        <h3>Workshops</h3>
+                    </div>
+                    <div class="glass-card about-card" data-reveal>
+                        <i data-lucide="globe" class="card-icon"></i>
+                        <h3>Web Development</h3>
+                    </div>
+                    <div class="glass-card about-card" data-reveal>
+                        <i data-lucide="smartphone" class="card-icon"></i>
+                        <h3>Mobile App Dev</h3>
+                    </div>
+                    <div class="glass-card about-card" data-reveal>
+                        <i data-lucide="megaphone" class="card-icon"></i>
+                        <h3>Digital Marketing</h3>
+                    </div>
+                    <div class="glass-card about-card" data-reveal>
+                        <i data-lucide="laptop" class="card-icon"></i>
+                        <h3>Career Programs</h3>
+                    </div>
+                    <div class="glass-card about-card" data-reveal>
+                        <i data-lucide="code-2" class="card-icon"></i>
+                        <h3>Community Programs</h3>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Ambassador Program Section -->
+        <section id="ambassador" class="section bg-dim">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Ambassador <span class="gradient-text">Program</span></h2>
+                    <p class="section-subtitle">Join as a campus ambassador and kickstart your professional journey.</p>
+                </div>
+                <div class="program-content">
+                    <div class="program-features grid grid-2">
+                        <div class="glass-card feature-card" data-reveal>
+                            <i data-lucide="check-circle-2" class="feature-icon"></i>
+                            <div>
+                                <h4>Represent Dominova</h4>
+                                <p>Represent Dominova in your college campus and build your network.</p>
+                            </div>
+                        </div>
+                        <div class="glass-card feature-card" data-reveal>
+                            <i data-lucide="clock" class="feature-icon"></i>
+                            <div>
+                                <h4>Flexible Work</h4>
+                                <p>Flexible work schedule following a 45-day cycle for tasks.</p>
+                            </div>
+                        </div>
+                        <div class="glass-card feature-card" data-reveal>
+                            <i data-lucide="trending-up" class="feature-icon"></i>
+                            <div>
+                                <h4>Performance Based</h4>
+                                <p>Incentives based on your performance and contribution.</p>
+                            </div>
+                        </div>
+                        <div class="glass-card feature-card" data-reveal>
+                            <i data-lucide="wallet" class="feature-icon"></i>
+                            <div>
+                                <h4>Wallet System</h4>
+                                <p>Transparent wallet system for tracking and withdrawing earnings.</p>
+                            </div>
+                        </div>
+                        <div class="glass-card feature-card" data-reveal>
+                            <i data-lucide="award" class="feature-icon"></i>
+                            <div>
+                                <h4>Certificates</h4>
+                                <p>Receive official certificates and leadership growth opportunities.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="process-flow" data-reveal>
+                        <div class="process-step">
+                            <div class="step-num">1</div>
+                            <p>Cycle Start</p>
+                            <span>Get onboarded & receive tasks</span>
+                        </div>
+                        <div class="process-step">
+                            <div class="step-num">2</div>
+                            <p>Work</p>
+                            <span>Complete ambassador tasks</span>
+                        </div>
+                        <div class="process-step">
+                            <div class="step-num">3</div>
+                            <p>Complete Tasks</p>
+                            <span>Submit proofs and reports</span>
+                        </div>
+                        <div class="process-step">
+                            <div class="step-num">4</div>
+                            <p>Cycle Reset</p>
+                            <span>Withdraw earnings & new cycle</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tasks Section -->
+        <section id="tasks" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Ambassador <span class="gradient-text">Tasks</span></h2>
+                </div>
+                <div class="tasks-grid">
+                    <div class="glass-card task-card" data-reveal>
+                        <div class="task-header">
+                            <div class="task-icon-bg"><i data-lucide="user-plus"></i></div>
+                            <h3>Task 1: Onboarding</h3>
+                        </div>
+                        <ul class="task-list">
+                            <li>Clear interview</li>
+                            <li>Receive certificate by mail</li>
+                            <li>Post certificate on LinkedIn</li>
+                            <li>Tag Dominova</li>
+                        </ul>
+                    </div>
+                    <div class="glass-card task-card" data-reveal>
+                        <div class="task-header">
+                            <div class="task-icon-bg"><i data-lucide="share-2"></i></div>
+                            <h3>Task 2: Community Promotion</h3>
+                        </div>
+                        <ul class="task-list">
+                            <li>Share community link</li>
+                            <li>Send to 5+ large WhatsApp groups</li>
+                            <li>Groups must have high members</li>
+                            <li>Take screenshots & submit proof</li>
+                        </ul>
+                    </div>
+                    <div class="glass-card task-card" data-reveal>
+                        <div class="task-header">
+                            <div class="task-icon-bg"><i data-lucide="user-check"></i></div>
+                            <h3>Task 3: Internship Onboarding</h3>
+                        </div>
+                        <ul class="task-list">
+                            <li>Bring students to paid internship</li>
+                            <li>After payment, incentive added to wallet</li>
+                        </ul>
+                    </div>
+                    <div class="glass-card task-card" data-reveal>
+                        <div class="task-header">
+                            <div class="task-icon-bg"><i data-lucide="instagram"></i></div>
+                            <h3>Task 4: Social Promotion</h3>
+                        </div>
+                        <ul class="task-list">
+                            <li>Promote Dominova Instagram</li>
+                            <li>Promote Dominova LinkedIn</li>
+                            <li>Bring followers</li>
+                        </ul>
+                    </div>
+                    <div class="glass-card task-card" data-reveal>
+                        <div class="task-header">
+                            <div class="task-icon-bg"><i data-lucide="file-text"></i></div>
+                            <h3>Task 5: Report Submission</h3>
+                        </div>
+                        <ul class="task-list">
+                            <li>Submit report after 45 days</li>
+                            <li>All tasks completed</li>
+                            <li>Wallet unlocked</li>
+                            <li>Withdraw payment</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Incentives Section -->
+        <section id="incentives" class="section bg-dim">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Incentive & <span class="gradient-text">Earnings</span></h2>
+                </div>
+                <div class="incentive-cards-container" data-reveal>
+                    <div class="glass-card incentive-card">
+                        <span class="students-count">1 – 4 students</span>
+                        <div class="amount-box">
+                            <span class="amount">₹250</span>
+                            <span class="per-student">per student</span>
+                        </div>
+                        <div class="card-divider"></div>
+                        <span class="max-earning">Up to ₹1,000</span>
+                    </div>
+                    <div class="glass-card incentive-card">
+                        <span class="students-count">5 – 6 students</span>
+                        <div class="amount-box">
+                            <span class="amount">₹300</span>
+                            <span class="per-student">per student</span>
+                        </div>
+                        <div class="card-divider"></div>
+                        <span class="max-earning">Up to ₹1,800</span>
+                    </div>
+                    <div class="glass-card incentive-card">
+                        <span class="students-count">7 – 10 students</span>
+                        <div class="amount-box">
+                            <span class="amount">₹350</span>
+                            <span class="per-student">per student</span>
+                        </div>
+                        <div class="card-divider"></div>
+                        <span class="max-earning">Up to ₹3,500</span>
+                    </div>
+                    <div class="glass-card incentive-card">
+                        <span class="students-count">11 – 16 students</span>
+                        <div class="amount-box">
+                            <span class="amount">₹400</span>
+                            <span class="per-student">per student</span>
+                        </div>
+                        <div class="card-divider"></div>
+                        <span class="max-earning">Up to ₹6,400</span>
+                    </div>
+                    <div class="glass-card incentive-card highlighted">
+                        <span class="students-count">17 – 20+ students</span>
+                        <div class="amount-box">
+                            <span class="amount">₹450</span>
+                            <span class="per-student">per student</span>
+                        </div>
+                        <div class="card-divider"></div>
+                        <span class="max-earning">₹9,000+</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Payment Rules Section -->
+        <section id="payment-rules" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Payment <span class="gradient-text">Rules</span></h2>
+                </div>
+                
+                <div class="payment-flow" data-reveal>
+                    <div class="flow-item glass-card">
+                        <i data-lucide="users"></i>
+                        <p>Students Pay</p>
+                    </div>
+                    <div class="flow-arrow">
+                        <i data-lucide="arrow-right"></i>
+                    </div>
+                    <div class="flow-item glass-card">
+                        <i data-lucide="credit-card"></i>
+                        <p>Incentive Added</p>
+                    </div>
+                    <div class="flow-arrow">
+                        <i data-lucide="arrow-right"></i>
+                    </div>
+                    <div class="flow-item glass-card">
+                        <i data-lucide="wallet"></i>
+                        <p>Wallet Stored</p>
+                    </div>
+                    <div class="flow-arrow">
+                        <i data-lucide="arrow-right"></i>
+                    </div>
+                    <div class="flow-item glass-card">
+                        <i data-lucide="check-circle"></i>
+                        <p>Withdraw</p>
+                    </div>
+                </div>
+
+                <div class="rules-card glass-card" data-reveal>
+                    <ul class="detailed-rules">
+                        <li>Payment only after student payment</li>
+                        <li>No payment for unpaid registration</li>
+                        <li>Cycle duration: 45 days</li>
+                        <li>Amount stored in wallet</li>
+                        <li>Wallet withdraw after cycle completion</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Task Unlock Rules Section -->
+        <section id="unlock-rules" class="section bg-dim">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Task <span class="gradient-text">Unlock Rules</span></h2>
+                </div>
+                
+                <div class="unlock-container">
+                    <div class="glass-card unlock-row" data-reveal>
+                        <div class="unlock-info">
+                            <span class="students">1 – 4 students</span>
+                            <span class="requirement">Complete any 1 task</span>
+                        </div>
+                        <div class="progress-track">
+                            <div class="progress-fill" style="width: 25%;"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="glass-card unlock-row" data-reveal>
+                        <div class="unlock-info">
+                            <span class="students">5 – 10 students</span>
+                            <span class="requirement">Complete any 2 tasks</span>
+                        </div>
+                        <div class="progress-track">
+                            <div class="progress-fill" style="width: 50%;"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="glass-card unlock-row" data-reveal>
+                        <div class="unlock-info">
+                            <span class="students">11 – 16 students</span>
+                            <span class="requirement">Complete any 3 tasks</span>
+                        </div>
+                        <div class="progress-track">
+                            <div class="progress-fill" style="width: 75%;"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="glass-card unlock-row" data-reveal>
+                        <div class="unlock-info">
+                            <span class="students">17+ students</span>
+                            <span class="requirement">Complete all tasks</span>
+                        </div>
+                        <div class="progress-track">
+                            <div class="progress-fill" style="width: 100%;"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="stats-grid grid grid-4" data-reveal>
+                    <div class="stat-card">
+                        <span class="stat-num">500+</span>
+                        <span class="stat-label">Students Trained</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-num">200+</span>
+                        <span class="stat-label">Internships Completed</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-num">150+</span>
+                        <span class="stat-label">Ambassadors</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-num">50+</span>
+                        <span class="stat-label">Colleges Reached</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Explore Section -->
+        <section id="services" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Explore <span class="gradient-text">More</span></h2>
+                </div>
+                <div class="explore-grid grid grid-2">
+                    <div class="glass-card explore-card" data-reveal>
+                        <div class="explore-content">
+                            <h3>Ambassador</h3>
+                            <p>Full ambassador program details, benefits, and application process.</p>
+                        </div>
+                        <a href="ambassador.html" class="explore-link"><i data-lucide="arrow-right"></i></a>
+                    </div>
+                    <div class="glass-card explore-card" data-reveal>
+                        <div class="explore-content">
+                            <h3>Services</h3>
+                            <p>Web development, mobile apps, digital marketing, and more.</p>
+                        </div>
+                        <a href="#" class="explore-link"><i data-lucide="arrow-right"></i></a>
+                    </div>
+                    <div class="glass-card explore-card" data-reveal>
+                        <div class="explore-content">
+                            <h3>Community & Events</h3>
+                            <p>Join workshops, hackathons, and student community events.</p>
+                        </div>
+                        <a href="https://chat.whatsapp.com/KR2smflkWytDxVsbcOEDbB" class="explore-link"><i data-lucide="arrow-right"></i></a>
+                    </div>
+                    <div class="glass-card explore-card" data-reveal>
+                        <div class="explore-content">
+                            <h3>Contact</h3>
+                            <p>Get in touch with Dominova for partnerships and queries.</p>
+                        </div>
+                        <a href="#" class="explore-link"><i data-lucide="arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Join CTA Section -->
+        <section id="join" class="section">
+            <div class="container">
+                <div class="glass-card join-card" data-reveal>
+                    <h2>Join <span class="brand-blue">Dominova</span> Campus Ambassador</h2>
+                    <p>Start your journey today and unlock real career opportunities</p>
+                    <div class="join-btns">
+                        <a href="https://docs.google.com/forms/d/e/1FAIpQLSfUViucS4dHVeclfPZkE-yeV3QrBg2LQJU3gWmg-2Rkr2pnAg/viewform" class="btn btn-primary btn-glow">
+                            <i data-lucide="users"></i> Apply Ambassador <i data-lucide="arrow-right"></i>
+                        </a>
+                        <a href="https://docs.google.com/forms/d/e/1FAIpQLSfUViucS4dHVeclfPZkE-yeV3QrBg2LQJU3gWmg-2Rkr2pnAg/viewform" class="btn btn-outline btn-glow">
+                            Apply Internship
+                        </a>
+                        <a href="https://chat.whatsapp.com/KR2smflkWytDxVsbcOEDbB" class="btn btn-outline btn-glow">
+                            Join Community
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contact">
+        <div class="container footer-content">
+            <div class="footer-info">
+                <a href="#" class="logo">Dominova</a>
+                <p>IT Services & EdTech company empowering students across India with real-world skills and career opportunities.</p>
+            </div>
+            <div class="footer-contact">
+                <h4>Contact</h4>
+                <ul>
+                    <li><i data-lucide="phone"></i> +91 8754325192</li>
+                    <li><i data-lucide="mail"></i> dominova.office@gmail.com</li>
+                    <li><i data-lucide="map-pin"></i> Chennai, Tamil Nadu</li>
+                    <li><i data-lucide="globe"></i> dominova.tech</li>
+                </ul>
+            </div>
+            <div class="footer-follow">
+                <h4>Follow Us</h4>
+                <div class="social-box-row">
+                    <a href="https://www.instagram.com/dominova_chennai_" class="social-box" target="_blank" rel="noopener noreferrer">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="social-icon"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line></svg>
+                    </a>
+                    <a href="https://www.linkedin.com/checkpoint/lg/login-challenge-submit?lastCv=AgHIsHodP0FnTQAAAZ27O95_7TT-6vbqxhikryOzzd28LcUoU--3WyZRtEo&_d=d&session_redirect=%2Fauthwall&vcd=AgEdydx-GfunKAAAAZ27RRyPC4We1YGYjL_N4NFXBhXeRyR4nj1aV5W56YrZQpGCbYybVJN-vw-luzm13yqn4HL_FVuktw&pageInstance=urn%3Ali%3Apage%3Ad_checkpoint_ch_captchaV2Challenge%3BoDwJVRueS2u%2BOsjjLBs0Wg%3D%3D&controlId=d_checkpoint_ch_captchaV2Challenge-Submit&ut=1pEqN-rHuUVYc1" class="social-box" target="_blank" rel="noopener noreferrer">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="social-icon"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect width="4" height="12" x="2" y="9"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                    </a>
+                    <a href="https://dominova-portfolio-showcase.vercel.app/" class="social-box" target="_blank" rel="noopener noreferrer">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="social-icon"><rect width="20" height="14" x="2" y="7" rx="2" ry="2"></rect><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Dominova. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <button id="back-to-top" class="back-to-top">
+        <i data-lucide="arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+    <script>
+        // Ensure Lucide icons are created after the DOM is fully loaded
+        document.addEventListener('DOMContentLoaded', () => {
+            lucide.createIcons();
+        });
+    </script>
+</body>
+</html>
